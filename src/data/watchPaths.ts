@@ -76,22 +76,6 @@ export const WATCH_PATHS: WatchPath[] = [
     ],
   },
   {
-    id: 'mystic-vision-arc',
-    badge: 'CHAOS MAGIC & SYNTHESIS',
-    title: 'Wanda, Agatha & Vision Quest Arc',
-    subtitle:
-      'Trace the mystic Earth-616 storyline from Westview Hex and the Darkhold to Agatha All Along and Vision Quest.',
-    accentColor: '#FB7185',
-    targetTitle: 'Vision Quest (2026)',
-    movieIds: [
-      'avengers-age-of-ultron',
-      'wandavision',
-      'doctor-strange-mom',
-      'agatha-all-along',
-      'vision-quest',
-    ],
-  },
-  {
     id: 'defenders-street',
     badge: 'NEW YORK STREET-LEVEL',
     title: 'The Defenders & Born Again Saga',

@@ -102,20 +102,6 @@ export function AdaptiveShell({ children }: { children: React.ReactNode }) {
         {children}
       </main>
 
-      {/* Mobile Minimal TMDB Attribution */}
-      {hasMounted && isMobile && (
-        <div className="border-t border-[#2A2F3D] bg-[#0A0C10] px-4 pt-4 pb-24">
-          <a
-            href="https://www.themoviedb.org"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex items-center justify-center gap-2.5 text-[10px] text-[#8B8376]"
-          >
-            <TmdbLogo className="h-3.5 w-auto shrink-0 opacity-80" />
-            <span>Uses the TMDB API (not endorsed or certified by TMDB).</span>
-          </a>
-        </div>
-      )}
 
       {/* Desktop Minimal Footer */}
       {(!hasMounted || !isMobile) && (
