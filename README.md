@@ -1,6 +1,6 @@
 # Marvel Multiverse Screen
 
-A comprehensive **Marvel Multiverse Encyclopedia** built with **Next.js 16 (App Router)**, **React 19**, **Tailwind CSS**, and **Motion**. Designed in an **Official Marvel Handbook (Dark Collector's Edition)** aesthetic, it archives **92 films & series** and **248 canonical character & variant dossiers** across **Earth-616 (MCU)**, **Earth-10005 (Fox X-Men)**, **Sony Spider-Verse**, and **Defenders & Legacy**—complete with an interactive Sacred Timeline, bidirectional cross-universe variant links, and a Road to Doomsday Watch Guide.
+A comprehensive **Marvel Multiverse Encyclopedia** built with **Next.js 16 (App Router)**, **React 19**, **Tailwind CSS**, and **Motion**. Designed in a **Dark Collector's Edition** aesthetic, it archives **92 films & series** and **248 canonical character & variant dossiers** across **Earth-616 (MCU)**, **Earth-10005 (Fox X-Men)**, **Sony Spider-Verse**, and **Defenders & Legacy**—complete with an interactive Sacred Timeline, bidirectional cross-universe variant links, and a Road to Doomsday Watch Guide.
 
 ---
 

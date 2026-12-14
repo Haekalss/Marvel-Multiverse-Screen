@@ -321,7 +321,7 @@ export function HomeClient() {
           <div>
             <p className="text-xs font-mono-code text-[#E2B954] uppercase tracking-widest inline-flex items-center gap-2">
               <span className="w-2 h-2 bg-[#E62429] inline-block" />
-              OFFICIAL HANDBOOK PROFILE
+              CHARACTER DOSSIER PROFILE
             </p>
             <h2 className="font-display text-3xl sm:text-4xl text-[#F5F0E6] mt-1">
               CHARACTER DOSSIER &amp; POWER GRID

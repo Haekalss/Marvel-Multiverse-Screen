@@ -49,7 +49,7 @@ export function AdaptiveShell({ children }: { children: React.ReactNode }) {
               <MarvelLogo className="h-8 w-auto shadow-sm" />
               <div className="hidden xl:flex flex-col border-l-2 border-[#E62429] pl-3">
                 <span className="font-display text-lg leading-none tracking-wider text-[#F5F0E6] group-hover:text-[#E2B954] transition-colors">
-                  OFFICIAL HANDBOOK
+                  MULTIVERSE ARCHIVE
                 </span>
                 <span className="text-[10px] font-mono-code tracking-widest text-[#B8B0A2]">
                   SCREEN ENCYCLOPEDIA • VOL. IV
