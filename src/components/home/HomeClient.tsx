@@ -278,17 +278,16 @@ export function HomeClient() {
                 REALITY VOLUMES
               </span>
               <span className="text-[10px] font-mono-code text-[#B8B0A2]">
-                <span className="lg:hidden">SWIPE REALITIES</span>
-                <span className="hidden lg:inline">OPEN VOLUME</span>
+                OPEN VOLUME
               </span>
             </div>
 
-            <div className="flex lg:flex-col gap-2.5 overflow-x-auto lg:overflow-visible snap-x snap-mandatory pb-1 lg:pb-0 -mx-4 px-4 lg:mx-0 lg:px-0">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-2.5">
               {UNIVERSES.map((u, idx) => (
                 <Link
                   key={u.id}
                   href={`/catalog?universe=${u.id}`}
-                  className="min-w-[240px] sm:min-w-[260px] lg:min-w-0 shrink-0 snap-start group block p-3.5 bg-[#0D0F14] hover:bg-[#1D212D] border border-[#2A2F3D] hover:border-[#E2B954]/50 rounded-xs transition-colors"
+                  className="min-w-0 group block p-3.5 bg-[#0D0F14] hover:bg-[#1D212D] border border-[#2A2F3D] hover:border-[#E2B954]/50 rounded-xs transition-colors"
                   style={{ borderLeftWidth: '4px', borderLeftColor: u.color }}
                 >
                   <div className="flex items-center justify-between gap-2">

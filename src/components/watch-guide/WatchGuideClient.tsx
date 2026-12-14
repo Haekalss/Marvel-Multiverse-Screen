@@ -105,8 +105,8 @@ export function WatchGuideClient() {
 
         {activeTab === 'paths' ? (
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-            {/* Curated Path Cards: Horizontal Swipe Strip on Mobile, Sticky Vertical Stack on Desktop */}
-            <div className="lg:col-span-4 lg:sticky lg:top-24 flex lg:flex-col gap-3 overflow-x-auto lg:overflow-visible snap-x snap-mandatory pb-2 lg:pb-0 -mx-4 px-4 lg:mx-0 lg:px-0">
+            {/* Curated Path Cards: Vertical Stack on Mobile & Desktop */}
+            <div className="lg:col-span-4 lg:sticky lg:top-24 flex flex-col gap-3">
               {WATCH_PATHS.map((path) => {
                 const count = path.movieIds.filter((id) => isWatched(id)).length;
                 const pct = Math.round((count / path.movieIds.length) * 100);
@@ -117,7 +117,7 @@ export function WatchGuideClient() {
                     key={path.id}
                     type="button"
                     onClick={() => setSelectedPathId(path.id)}
-                    className={`min-w-[260px] sm:min-w-[290px] lg:min-w-0 lg:w-full snap-start shrink-0 text-left p-4 bg-[#151821] border clip-comic transition-all ${
+                    className={`w-full text-left p-4 bg-[#151821] border clip-comic transition-all ${
                       selected
                         ? 'border-[#E2B954]/60 shadow-lg bg-[#1D212D]'
                         : 'border-[#2A2F3D] hover:border-[#8B8376]'
