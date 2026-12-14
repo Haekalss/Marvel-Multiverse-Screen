@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 840" width="600" height="840">
+  <defs>
+    <linearGradient id="bg-blade-mcu" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D0D12"/>
+      <stop offset="55%" stop-color="#16161F"/>
+      <stop offset="100%" stop-color="#09090D"/>
+    </linearGradient>
+    <radialGradient id="glow-blade-mcu" cx="50%" cy="42%" r="50%">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#F97316" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots-blade-mcu" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.4" fill="#FFFFFF" opacity="0.06"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="840" fill="url(#bg-blade-mcu)"/>
+  <rect width="600" height="840" fill="url(#dots-blade-mcu)"/>
+  <rect width="600" height="840" fill="url(#glow-blade-mcu)"/>
+  <rect x="20" y="20" width="560" height="800" fill="none" stroke="#F97316" stroke-width="2" opacity="0.55"/>
+  <path d="M20 68 L68 20 M532 20 L580 68 M20 772 L68 820 M532 820 L580 772" stroke="#DC2626" stroke-width="3"/>
+  <rect x="38" y="38" width="175" height="36" fill="#F97316"/>
+  <text x="50" y="62" fill="#FFFFFF" font-family="monospace" font-weight="700" font-size="16" letter-spacing="2">DEFENDERS</text>
+  <text x="562" y="62" text-anchor="end" fill="#94A3B8" font-family="monospace" font-weight="700" font-size="18" letter-spacing="3">2028</text>
+  
+        <circle cx="300" cy="340" r="130" fill="none" stroke="#F97316" stroke-width="5"/>
+        <polygon points="300,200 326,315 440,340 326,365 300,480 274,365 160,340 274,315" fill="#DC2626" opacity="0.85"/>
+  <rect x="38" y="625" width="524" height="2" fill="#F97316" opacity="0.7"/>
+  <text x="40" y="675" fill="#94A3B8" font-family="monospace" font-size="15" letter-spacing="4">MIDNIGHT PROTOCOL</text>
+  <text x="40" y="738" fill="#FFFFFF" font-family="Impact, Arial Black, sans-serif" font-size="40" letter-spacing="2">BLADE (MCU)</text>
+  <text x="40" y="790" fill="#F97316" font-family="monospace" font-size="14" letter-spacing="3">MULTIVERSE SCREEN ARCHIVE // VERIFIED FILE</text>
+</svg>

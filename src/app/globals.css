@@ -1,0 +1,151 @@
+@import "tailwindcss";
+
+:root {
+  --bg-primary: #0D0F14;
+  --bg-surface: #151821;
+  --bg-elevated: #1D212D;
+  --border-subtle: #2A2F3D;
+  --text-primary: #F5F0E6;
+  --text-secondary: #B8B0A2;
+  --accent-brass: #E2B954;
+  --accent-marvel: #E62429;
+  --universe-616: #E62429;
+  --universe-10005: #FACC15;
+  --universe-10005-alt: #38BDF8;
+  --universe-sony: #9333EA;
+  --universe-sony-alt: #22D3EE;
+  --universe-defenders: #F97316;
+  --accent-doomsday: #34D399;
+}
+
+@theme inline {
+  --color-background: var(--bg-primary);
+  --color-foreground: var(--text-primary);
+  --color-surface: var(--bg-surface);
+  --color-marvel-red: var(--accent-marvel);
+  --color-codex-brass: var(--accent-brass);
+  --color-doomsday: var(--accent-doomsday);
+  --font-display: var(--font-bebas-neue), "Bebas Neue", Impact, sans-serif;
+  --font-sans: var(--font-plus-jakarta), "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), "JetBrains Mono", monospace;
+}
+
+html {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Official Handbook Print Halftone & Collector Reference Grid */
+.bg-halftone {
+  background-image: radial-gradient(rgba(226, 185, 84, 0.065) 1px, transparent 1px);
+  background-size: 14px 14px;
+}
+
+.bg-halftone-red {
+  background-image: radial-gradient(rgba(230, 36, 41, 0.09) 1.2px, transparent 1.2px);
+  background-size: 12px 12px;
+}
+
+.bg-tva-grid {
+  background-image:
+    linear-gradient(to right, rgba(226, 185, 84, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(226, 185, 84, 0.04) 1px, transparent 1px);
+  background-size: 42px 42px;
+}
+
+/* Deep Cosmic Space Background for Sacred Timeline */
+.bg-cosmic-stars {
+  background-color: #05050A;
+  background-image:
+    radial-gradient(1px 1px at 14% 22%, rgba(255, 255, 255, 0.55), transparent),
+    radial-gradient(1px 1px at 38% 72%, rgba(255, 255, 255, 0.35), transparent),
+    radial-gradient(1.5px 1.5px at 64% 18%, rgba(167, 243, 208, 0.45), transparent),
+    radial-gradient(1px 1px at 84% 58%, rgba(255, 255, 255, 0.45), transparent),
+    radial-gradient(1.5px 1.5px at 28% 48%, rgba(250, 204, 21, 0.35), transparent),
+    radial-gradient(1px 1px at 74% 85%, rgba(192, 132, 252, 0.4), transparent),
+    radial-gradient(ellipse at 50% 50%, rgba(16, 185, 129, 0.06) 0%, transparent 70%);
+  background-size: 280px 280px, 340px 340px, 420px 420px, 310px 310px, 390px 390px, 460px 460px, 100% 100%;
+}
+
+/* Chamfered Comic Panel / Handbook Corners */
+.clip-comic {
+  clip-path: polygon(
+    0 10px,
+    10px 0,
+    100% 0,
+    100% calc(100% - 10px),
+    calc(100% - 10px) 100%,
+    0 100%
+  );
+}
+
+.clip-comic-lg {
+  clip-path: polygon(
+    0 18px,
+    18px 0,
+    100% 0,
+    100% calc(100% - 18px),
+    calc(100% - 18px) 100%,
+    0 100%
+  );
+}
+
+.clip-badge {
+  clip-path: polygon(6px 0, 100% 0, calc(100% - 6px) 100%, 0 100%);
+}
+
+/* Typography helpers */
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: 0.04em;
+}
+
+.font-mono-code {
+  font-family: var(--font-mono);
+}
+
+/* Custom Archival Dark Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0D0F14;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2A2F3D;
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #E2B954;
+}
+
+/* Loki Timeline Temporal Energy Flow */
+@keyframes lokiFlow {
+  0% {
+    stroke-dashoffset: 0;
+  }
+  100% {
+    stroke-dashoffset: -120;
+  }
+}
+
+.loki-flow {
+  animation: lokiFlow 4s linear infinite;
+}
+
+/* Safe area padding for mobile bottom bar */
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}

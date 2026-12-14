@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090A10"/>
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="crest" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#FFFFFF" fill-opacity="0.08"/>
+    </pattern>
+  </defs>
+  <rect width="500" height="500" fill="#090A10"/>
+  <rect width="500" height="500" fill="url(#bg)"/>
+  <rect width="500" height="500" fill="url(#dots)"/>
+  <!-- Comic HUD Corner Brackets -->
+  <path d="M24 64 V24 H64 M436 24 H476 V64 M476 436 V476 H436 M64 476 H24 V436" fill="none" stroke="#EC4899" stroke-width="3" stroke-opacity="0.7"/>
+  <!-- Top Universe Tag -->
+  <rect x="38" y="38" width="150" height="26" fill="#EC4899" fill-opacity="0.2" stroke="#EC4899" stroke-opacity="0.6"/>
+  <text x="113" y="56" text-anchor="middle" fill="#EC4899" font-family="monospace" font-size="12" font-weight="bold" letter-spacing="2">SONY-VERSE</text>
+  <!-- Heroic Shaded Crest / Emblem -->
+  <circle cx="250" cy="215" r="130" fill="#EC4899" fill-opacity="0.09" stroke="#EC4899" stroke-opacity="0.25" stroke-width="2" stroke-dasharray="8 6"/>
+  <path d="M165 290 C155 150 195 105 250 105 C305 105 345 150 335 290 Z" fill="url(#crest)" fill-opacity="0.22" stroke="url(#crest)" stroke-width="5" stroke-linejoin="round"/>
+  <text x="250" y="232" text-anchor="middle" fill="#FFFFFF" font-family="Impact, sans-serif" font-size="46" letter-spacing="3">EARTH-65</text>
+  <!-- Bottom Comic Dossier Nameplate -->
+  <rect x="36" y="378" width="428" height="86" fill="#0D0E16" fill-opacity="0.92" stroke="#EC4899" stroke-opacity="0.5"/>
+  <rect x="36" y="378" width="6" height="86" fill="#EC4899"/>
+  <text x="58" y="418" fill="#FFFFFF" font-family="Impact, sans-serif" font-size="34" letter-spacing="2">SPIDER-GWEN</text>
+  <text x="58" y="446" fill="#94A3B8" font-family="monospace" font-size="14" letter-spacing="2">GWEN STACY (65)</text>
+</svg>

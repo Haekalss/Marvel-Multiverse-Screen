@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 700">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D0D12"/>
+      <stop offset="100%" stop-color="#E62429" stop-opacity="0.34"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="700" fill="#0D0D12"/>
+  <rect width="500" height="700" fill="url(#g)"/>
+  <circle cx="380" cy="170" r="175" fill="#E62429" fill-opacity="0.14"/>
+  <rect x="24" y="24" width="452" height="652" fill="none" stroke="#E62429" stroke-opacity="0.4" stroke-width="2"/>
+  <rect x="40" y="48" width="145" height="28" fill="#E62429" fill-opacity="0.22"/>
+  <text x="52" y="67" fill="#E62429" font-family="monospace" font-size="13" font-weight="bold">EARTH-616</text>
+  <text x="40" y="545" fill="#94A3B8" font-family="monospace" font-size="15" letter-spacing="2">PHASE 1 • 2010</text>
+  <text x="40" y="596" fill="#FFFFFF" font-family="Impact, sans-serif" font-size="34" letter-spacing="1.5">IRON MAN 2</text>
+  <rect x="40" y="624" width="110" height="5" fill="#E62429"/>
+</svg>
